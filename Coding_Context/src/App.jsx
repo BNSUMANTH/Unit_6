@@ -7,7 +7,7 @@ import WeatherDisplay from "./components/WeatherDisplay";
 
 
 
-const API_KEY="46d486a64bf28c37f349c14b95373368"
+const API_KEY=""
 
 function App() {
   const [city,setCity]=useState("");
